@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  backend:
+    image: todo-list-backend
+    ports:
+      - "8080:8080"
+    environment:
+      DB_URL: jdbc:h2:mem:prodDb
+      DB_USER: admin
+      DB_PASSWORD: 1234
